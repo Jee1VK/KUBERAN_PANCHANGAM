@@ -35,6 +35,18 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/file_paths"></meta-data>
         </provider>
+
+        <receiver
+            android:name=".PanchangamWidgetProvider"
+            android:exported="true"
+            android:label="Kuberan Panchangam">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/panchangam_widget_info" />
+        </receiver>
     </application>
 
     <!-- Permissions -->
