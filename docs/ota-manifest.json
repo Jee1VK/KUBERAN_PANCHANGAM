@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "appId": "com.kuberansilks.panchangam",
-  "version": "2.0.0-v82",
-  "bundleHash": "e3c6f6d9d570b9d84a1eca178b452a3a0c5d4e2ac1c9247b2585f095d62a131a",
+  "version": "2.0.0-v83",
+  "bundleHash": "329a0c17d1d3098176a04adab81b64f5d5f6a3c97fa9952f1fc87290ac7d10f8",
   "minNativeVersionCode": 1,
   "baseUrl": "https://jee1vk.github.io/KUBERAN_PANCHANGAM/",
-  "builtAt": "2026-12-21T08:22:23.010Z",
+  "builtAt": "2026-12-21T09:08:25.393Z",
   "files": {
     "404.html": {
       "sha256": "f8be15092d62d990282a14ba5847fb5bb7d2f0c77a737e6986a8e2e5af770067",
@@ -24,64 +24,64 @@
       "size": 169333
     },
     "index.html": {
-      "sha256": "15dcaa866ee1cf5241660fb9600538c8fd169bb30ed3d2aaef7b2dfa901814f2",
-      "size": 877178
+      "sha256": "3e7de891dbba07531bae1e27f03bcfe5dd8fc9ec29b036b68f78dbcf1d5b2c06",
+      "size": 874441
     },
     "js/app.js": {
-      "sha256": "61442f174ccef1791408c470fe9082cabdcb1e029a87a7c393a7c530a541099c",
-      "size": 6679
+      "sha256": "0785ecf3f6557da4a300317311a496962d0e10b75a6141392c89a8b8879f6052",
+      "size": 6410
     },
     "js/ashtakoota.js": {
-      "sha256": "518fe52db5588b293d3dd1e8c0e832caae6e6a7188820e93cfcea8759cc87f02",
-      "size": 22646
+      "sha256": "0bcab0d7ed479c8ac134a69128900d07a680cb3e9d691e271a8356e7b785c142",
+      "size": 22537
     },
     "js/astronomy.js": {
       "sha256": "f41139a87941ea017ab902b954c9389fa27ea72083d7fab4971756d7769d14e6",
       "size": 116424
     },
     "js/ayanamsa.js": {
-      "sha256": "5c4130416c5396c714f95b7dc739e733d49c0dca7d050e42216a3c3da738af0f",
-      "size": 13316
+      "sha256": "cf3c5f6e7baa2e9b910befa2dddbc37f8caaa0ac928e32069ae6d9eadf18e64a",
+      "size": 13625
     },
     "js/cities.js": {
-      "sha256": "281e007e20abda136ecc383e5d608f5e0a88db596b12a6371bea9e51c235c9aa",
-      "size": 19431
+      "sha256": "a0a955f51df94ffd7a9b11040a31907237b5d61e65a8c57e7d2cfaa810268072",
+      "size": 19848
     },
     "js/ephemeris.js": {
-      "sha256": "fa6f1c60d2d3f90e3026664976d2060d74149daace723361427d47808115fe24",
-      "size": 28131
+      "sha256": "358d7005e23ca6437c21c965d1ddb481b8e0e569689c73e0aa8e9d8eecb40e07",
+      "size": 28321
     },
     "js/exportUtils.js": {
-      "sha256": "34670f39161a08e902a5cc5fd72f957fde239c7e26fef55b9876a100fd8e35ae",
-      "size": 9720
+      "sha256": "33166cdcfb2cfe3282b3761f778f9bc8c60a1dbb71d81a7b4d483dbfd3198f4e",
+      "size": 10129
     },
     "js/familyStore.js": {
-      "sha256": "623fc2c3ceaa0f42dd478147e9d61468eef9727834189e5c25bbf97b89f13cd2",
-      "size": 21041
+      "sha256": "aafe224dba8f152f11815d4ee43e280c89a16c7846dd9a9b4c26dc5beb2214ba",
+      "size": 20395
     },
     "js/muhurthaEngine.js": {
-      "sha256": "f47f176a463b2e393e4d9ca7343f470cf49914b319703034b60b747c33f863ca",
-      "size": 19996
+      "sha256": "52bd0672440939bca45624598cee29792429b2596d9e3922d043bcc701a10f27",
+      "size": 20032
     },
     "js/otaClient.js": {
-      "sha256": "c9b849eece29059a919873aa8811dde69c1b5afc54d2ee7743648d96bfc32bef",
-      "size": 28797
+      "sha256": "cedb4b273568e5a1ef871b03f60f1b95c66b8ca7642f8d4c29dc14f7373f5288",
+      "size": 27450
     },
     "manifest.json": {
       "sha256": "4c962fdf6cf4bbb34b92de02cf759d2beddea7031b01b9320a386c8aecc0f122",
       "size": 757
     },
     "privacy.html": {
-      "sha256": "6c6d6e4fa8bf54b9f1f61df54b8870a0fe142ad589535c9e2905061cd5c5977d",
-      "size": 34317
+      "sha256": "d4a72b2c04c534220b714ea3294ebbc1c5b64eab7a801143e6fc66028c81cc53",
+      "size": 33743
     },
     "sw.js": {
-      "sha256": "ce61ed6a48f19f09a3a610d551a1c8ac053c28556ac465799657dcad95e93625",
+      "sha256": "1b0b31b1e7e1e046ca1a6b75813e7fc10ad277117be51db802c1104bd1800149",
       "size": 2158
     },
     "terms.html": {
-      "sha256": "5bcadeec355558287728b2758b6d996d12072c2b74433b7a24d52c8e7cc039c3",
-      "size": 21587
+      "sha256": "e8bd3d88829e0e0c098aa514b3d46f2cefbd4391c74c6e181f5db8d2602652a5",
+      "size": 21860
     }
   }
 }
