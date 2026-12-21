@@ -7,6 +7,9 @@ import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.res.AssetManager;
 import android.os.Build;
+import android.print.PrintAttributes;
+import android.print.PrintDocumentAdapter;
+import android.print.PrintManager;
 import android.util.Log;
 
 import com.getcapacitor.JSObject;
@@ -487,6 +490,46 @@ public class OtaUpdaterPlugin extends Plugin {
             call.resolve(ret);
         } catch (Exception e) {
             call.reject("Rollback failed: " + e.getMessage(), e);
+        }
+    }
+
+    @PluginMethod
+    public void printCurrentPage(PluginCall call) {
+        try {
+            Activity activity = getActivity();
+            if (activity == null || getBridge() == null || getBridge().getWebView() == null) {
+                call.reject("WebView unavailable for printing");
+                return;
+            }
+            final String rawTitle = call.getString("title", "Kuberan_Panchangam_Report");
+            final String jobName = (rawTitle == null || rawTitle.trim().isEmpty())
+                ? "Kuberan_Panchangam_Report"
+                : rawTitle.trim();
+
+            activity.runOnUiThread(() -> {
+                try {
+                    android.webkit.WebView webView = getBridge().getWebView();
+                    PrintManager printManager = (PrintManager) activity.getSystemService(Context.PRINT_SERVICE);
+                    if (printManager == null) {
+                        call.reject("Android PrintManager unavailable");
+                        return;
+                    }
+                    PrintDocumentAdapter adapter = webView.createPrintDocumentAdapter(jobName);
+                    PrintAttributes attrs = new PrintAttributes.Builder()
+                        .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                        .setColorMode(PrintAttributes.COLOR_MODE_COLOR)
+                        .build();
+                    printManager.print(jobName, adapter, attrs);
+                    JSObject ret = new JSObject();
+                    ret.put("printed", true);
+                    ret.put("jobName", jobName);
+                    call.resolve(ret);
+                } catch (Exception uiErr) {
+                    call.reject("Print dialog failed: " + uiErr.getMessage(), uiErr);
+                }
+            });
+        } catch (Exception e) {
+            call.reject("Print failed: " + e.getMessage(), e);
         }
     }
 
