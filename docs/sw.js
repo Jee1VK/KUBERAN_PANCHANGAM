@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kuberan-panchangam-v80';
+const CACHE_NAME = 'kuberan-panchangam-v81';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
